@@ -1,0 +1,8 @@
+{
+  "meteoescolesDHT22|block": "DHT22 Meteoescoles",
+  "meteoescolesDHT22.query|block": "llegeix DHT22 al pin %pin || pull-up intern %pullUp",
+  "meteoescolesDHT22.successful|block": "lectura DHT22 correcta?",
+  "meteoescolesDHT22.temperature|block": "temperatura DHT22 (°C)",
+  "meteoescolesDHT22.humidity|block": "humitat DHT22 (%)",
+  "meteoescolesDHT22.error|block": "codi d'error DHT22"
+}
