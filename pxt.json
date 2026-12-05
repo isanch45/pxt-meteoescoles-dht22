@@ -1,0 +1,24 @@
+{
+  "name": "pxt-meteoescoles-dht22",
+  "version": "0.1.0",
+  "description": "Experimental native DHT22 continuous sampling driver for micro:bit V2 / Meteoescoles",
+  "dependencies": {
+    "core": "*"
+  },
+  "files": [
+    "README.md",
+    "dht22.ts",
+    "dht22.cpp",
+    "decoder.h",
+    "shims.d.ts",
+    "_locales/ca/pxt-meteoescoles-dht22-strings.json"
+  ],
+  "testFiles": [
+    "main.ts"
+  ],
+  "public": true,
+  "supportedTargets": [
+    "microbit"
+  ],
+  "preferredEditor": "tsprj"
+}
